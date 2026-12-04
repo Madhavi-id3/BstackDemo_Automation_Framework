@@ -13,6 +13,8 @@ Manually clicking through a shopping flow before every release is slow and easy 
 | Language | Java |
 | Test runner | TestNG |
 | Build and dependencies | Maven |
+| Browser automation | Selenium WebDriver |
+| Reporting | Extent Reports |
 | IDE | Eclipse |
 | Version control | Git and GitHub |
 
@@ -80,5 +82,5 @@ After a run, open the latest report from the `TestReports/` folder in your brows
 
 ## Author
 
-**Madhavi**
+**Madhavi Vempati**
 QA Automation | [GitHub](https://github.com/Madhavi-id3)
